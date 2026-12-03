@@ -1,0 +1,133 @@
+/* 仪表盘（S6-a1）：状态、下一铃、当前/下一节、健康提示与时间线。 */
+
+.dashboard-switch {
+  padding: 4px 10px;
+  border: 1px solid var(--app-border);
+  border-radius: 999px;
+  background: var(--app-surface);
+}
+
+.dashboard-status-lead {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dashboard-status-label {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--app-text);
+}
+
+.dashboard-status-card .ant-alert {
+  margin-top: 2px;
+}
+
+.dashboard-next-card .ant-card-body {
+  min-height: 172px;
+  display: flex;
+  align-items: center;
+}
+
+.dashboard-next {
+  width: 100%;
+  min-width: 0;
+}
+
+.dashboard-next-clock {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(46px, 8vw, 78px);
+  font-weight: 700;
+  line-height: 1.05;
+  letter-spacing: 0.015em;
+  color: var(--app-brand);
+  overflow-wrap: anywhere;
+}
+
+.dashboard-next-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 6px 0 4px;
+  font-size: 16px;
+}
+
+.dashboard-context-row {
+  margin-top: 16px;
+}
+
+.dashboard-context-card {
+  height: 100%;
+}
+
+.dashboard-context-current {
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.dashboard-health-card .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.dashboard-health-text {
+  margin: 0 !important;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.dashboard-timeline {
+  margin-top: 16px;
+  height: auto;
+}
+
+.dashboard-timeline-alert {
+  margin-bottom: 12px;
+}
+
+.dashboard-timeline .ant-list-item {
+  gap: 12px;
+  flex-wrap: wrap;
+  padding-inline: 4px;
+}
+
+.dashboard-timeline .ant-list-item-meta {
+  min-width: 0;
+}
+
+.dashboard-timeline .ant-list-item-action {
+  margin-inline-start: auto;
+}
+
+.timeline-event-label {
+  overflow-wrap: anywhere;
+}
+
+.timeline-next-tag {
+  margin-inline-start: 8px;
+}
+
+.dashboard-timeline-next {
+  border-radius: 8px;
+  background: var(--app-brand-soft);
+  padding-inline: 10px;
+}
+
+@media (max-width: 1100px) {
+  .dashboard-next-clock {
+    font-size: 52px;
+  }
+}
+
+@media (max-width: 720px) {
+  .dashboard-next-clock {
+    font-size: 44px;
+  }
+
+  .dashboard-status-label {
+    font-size: 21px;
+  }
+}

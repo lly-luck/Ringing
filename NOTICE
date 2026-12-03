@@ -1,0 +1,24 @@
+# NOTICE
+
+本仓库的源代码与文档以 MIT License 发布，版权归 Luck 所有。
+
+## 内置音频素材
+
+以下内置铃声素材**不适用** MIT License，仅随课间铃（ClassBell）应用一起分发：
+
+| 文件 | 说明 |
+|---|---|
+| `src-tauri/resources/sounds/classic.wav` | 由 `scripts/generate_sounds.py` 生成 |
+| `src-tauri/resources/sounds/electronic.wav` | 同上 |
+| `src-tauri/resources/sounds/chime.wav` | 同上 |
+| `src-tauri/resources/sounds/wood.wav` | 同上 |
+| `src-tauri/resources/sounds/short.wav` | 同上 |
+| `src-tauri/resources/sounds/source/7054.mp3` | 作者提供，已确认可随本应用公开分发 |
+| `src-tauri/resources/sounds/source/festive-classroom-bell-chime.mp3` | 作者提供，已确认可随本应用公开分发 |
+
+如需在本应用之外单独提取、再分发或商用上述音频素材，请先联系作者取得许可。
+
+## 第三方依赖
+
+Tauri、React、Ant Design、rodio 等第三方依赖分别遵循其自身许可证。
+相关许可证可在对应依赖的仓库或发布包中查阅。

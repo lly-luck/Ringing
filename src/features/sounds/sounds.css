@@ -1,0 +1,252 @@
+/* 铃声库（S6-a4）局部样式：只在本页引入，不修改共享样式。 */
+
+.sounds-page-root {
+  --sounds-default-border: rgba(15, 118, 110, 0.45);
+  --sounds-default-bg: rgba(15, 118, 110, 0.05);
+}
+
+:root[data-theme="dark"] .sounds-page-root {
+  --sounds-default-border: rgba(45, 212, 191, 0.55);
+  --sounds-default-bg: rgba(45, 212, 191, 0.08);
+}
+
+.sounds-alert {
+  margin-bottom: 16px;
+}
+
+.sounds-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 16px;
+  align-items: start;
+}
+
+.sounds-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.sounds-side {
+  position: sticky;
+  top: 0;
+  min-width: 0;
+}
+
+.sounds-section .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sounds-section-note {
+  font-size: 12px;
+}
+
+.sounds-inline-alert {
+  margin-bottom: 0;
+}
+
+.sounds-loading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 20px 4px;
+  color: var(--app-muted);
+  font-size: 13px;
+}
+
+/* ---------- 铃声卡片 ---------- */
+
+.sounds-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+.sound-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid var(--app-border);
+  border-radius: 10px;
+  background: var(--app-surface);
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.sound-card:hover {
+  border-color: var(--sounds-default-border);
+}
+
+.sound-card-default {
+  border-color: var(--sounds-default-border);
+  background: var(--sounds-default-bg);
+}
+
+.sound-card-head {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.sound-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  background: var(--app-brand-soft);
+  color: var(--app-brand);
+  font-size: 16px;
+}
+
+.sound-card-title {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.sound-card-name {
+  display: block;
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.sound-card-meta {
+  color: var(--app-muted);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.sound-card-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.sound-card-actions .ant-btn {
+  font-size: 12px;
+}
+
+.sound-previewing {
+  color: var(--app-brand);
+}
+
+/* ---------- 全局音频设置 ---------- */
+
+.sounds-default-box {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 12px;
+  border: 1px solid var(--app-border);
+  border-radius: 10px;
+  background: var(--app-bg);
+}
+
+.sounds-default-label {
+  font-size: 12px;
+}
+
+.sounds-default-value {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  color: var(--app-brand);
+}
+
+.sounds-default-value .ant-typography {
+  min-width: 0;
+}
+
+.sounds-default-warning {
+  font-size: 12px;
+}
+
+.sounds-divider {
+  margin: 16px 0 !important;
+}
+
+.sounds-setting-field + .sounds-setting-field {
+  margin-top: 16px;
+}
+
+.sounds-setting-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 4px;
+}
+
+.sounds-setting-hint-inline {
+  font-size: 12px;
+  text-align: end;
+}
+
+.sounds-setting-control {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sounds-setting-control .ant-slider {
+  flex: 1;
+  min-width: 0;
+  margin: 4px 6px;
+}
+
+.sounds-setting-control .ant-input-number-group-wrapper,
+.sounds-setting-control .ant-input-number {
+  flex: none;
+  width: 96px;
+}
+
+.sounds-settings-hint {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* ---------- 引用提示 ---------- */
+
+.sounds-usage-list {
+  margin: 4px 0 0;
+  padding-inline-start: 20px;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.sounds-blocked-text {
+  margin: 16px 0 0 !important;
+}
+
+.sounds-blocked-hint {
+  display: block;
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 991px) {
+  .sounds-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .sounds-side {
+    position: static;
+  }
+}

@@ -1,0 +1,273 @@
+/* 课表编辑器（S6-a2）局部样式：只在本页引入，不影响其他页面。 */
+
+.timetable-page-root {
+  --tt-conflict-bg: rgba(220, 38, 38, 0.07);
+  --tt-conflict-hover: rgba(220, 38, 38, 0.1);
+}
+
+:root[data-theme="dark"] .timetable-page-root {
+  --tt-conflict-bg: rgba(248, 113, 113, 0.16);
+  --tt-conflict-hover: rgba(248, 113, 113, 0.2);
+}
+
+.timetable-page {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 292px;
+  gap: 16px;
+  align-items: start;
+}
+
+.timetable-main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.timetable-side {
+  position: sticky;
+  top: 0;
+  min-width: 0;
+}
+
+.timetable-card .ant-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.timetable-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.timetable-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--app-text);
+}
+
+.timetable-hint {
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.timetable-weekdays {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+}
+
+.timetable-inline-alert {
+  margin-bottom: 0;
+}
+
+.timetable-issue-list {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+/* ---------- 课程表格 ---------- */
+
+.timetable-table-wrap {
+  min-width: 0;
+}
+
+.timetable-table .ant-table {
+  font-size: 12px;
+}
+
+.timetable-table .ant-table-thead > tr > th {
+  padding: 6px 6px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.timetable-table .ant-table-tbody > tr > td {
+  padding: 6px;
+  vertical-align: top;
+}
+
+.timetable-table .ant-table-tbody > tr.timetable-row-conflict > td {
+  background: var(--tt-conflict-bg) !important;
+}
+
+.timetable-table .ant-table-tbody > tr.timetable-row-conflict:hover > td {
+  background: var(--tt-conflict-hover) !important;
+}
+
+.timetable-time-cell,
+.timetable-name-cell,
+.timetable-sound-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.timetable-time-row {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.timetable-time-control {
+  flex: 1;
+  min-width: 0;
+}
+
+.timetable-time-control .ant-picker {
+  width: 100%;
+  min-width: 0;
+  padding: 0 4px;
+}
+
+.timetable-time-control .ant-picker-input > input {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+}
+
+.timetable-time-dash {
+  color: var(--app-muted);
+  font-size: 12px;
+  flex: none;
+}
+
+.timetable-conflict-tag {
+  align-self: flex-start;
+  margin-inline-end: 0;
+  font-size: 11px;
+  line-height: 18px;
+  padding-inline: 6px;
+}
+
+.timetable-sound-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 0;
+}
+
+.timetable-sound-label {
+  flex: none;
+  width: 24px;
+  color: var(--app-muted);
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.timetable-sound-select {
+  flex: 1;
+  min-width: 0;
+}
+
+.timetable-sound-select .ant-select-selector {
+  padding-inline: 6px !important;
+}
+
+.timetable-row-actions {
+  flex-wrap: nowrap;
+}
+
+.timetable-table-hint {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+/* ---------- 当天预览 ---------- */
+
+.timetable-preview-card .ant-card-body {
+  max-height: calc(100vh - 220px);
+  overflow: auto;
+}
+
+.timetable-preview-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.timetable-preview-title .ant-tag {
+  margin-inline-end: 0;
+  font-size: 11px;
+}
+
+.timetable-preview-timeline {
+  margin-top: 4px;
+  padding-top: 4px;
+}
+
+.timetable-preview-timeline .ant-timeline-item {
+  padding-bottom: 16px;
+}
+
+.timetable-preview-timeline .ant-timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timetable-preview-item {
+  min-width: 0;
+}
+
+.timetable-preview-head {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.timetable-preview-head .ant-tag {
+  margin-inline-end: 0;
+  font-size: 11px;
+  line-height: 18px;
+  padding-inline: 6px;
+}
+
+.timetable-preview-label {
+  font-size: 13px;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.timetable-preview-sound {
+  margin-top: 2px;
+  color: var(--app-muted);
+  font-size: 12px;
+  line-height: 1.4;
+  word-break: break-word;
+}
+
+.timetable-sound-fallback {
+  margin-left: 6px;
+  font-size: 11px;
+}
+
+.timetable-preview-summary {
+  display: block;
+  margin-top: 8px;
+  font-size: 12px;
+}
+
+/* ---------- 窄窗口：预览移到下方 ---------- */
+
+@media (max-width: 980px) {
+  .timetable-page {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .timetable-side {
+    position: static;
+  }
+
+  .timetable-preview-card .ant-card-body {
+    max-height: none;
+    overflow: visible;
+  }
+}

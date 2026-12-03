@@ -1,0 +1,88 @@
+/* 间隔编辑器（S6-a3）。仅本页样式；组件主题交给 Ant Design。 */
+
+.interval-page .interval-relation-alert,
+.interval-page .interval-message-alert {
+  margin-bottom: 16px;
+}
+
+.interval-page .interval-card {
+  margin-bottom: 16px;
+}
+
+.interval-page .interval-card:last-child {
+  margin-bottom: 0;
+}
+
+.interval-field + .interval-field {
+  margin-top: 16px;
+}
+
+.interval-field-label {
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--app-text);
+}
+
+.interval-required {
+  margin-inline-start: 4px;
+  color: var(--app-danger);
+}
+
+.interval-field-hint {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+}
+
+.interval-divider {
+  margin: 16px 0 !important;
+}
+
+.interval-presets {
+  margin-top: 16px;
+}
+
+.interval-error-list {
+  margin: 0;
+  padding-inline-start: 20px;
+}
+
+/* 预览卡片在宽屏下跟随滚动，方便边改边看。 */
+.interval-preview-card {
+  position: sticky;
+  top: 0;
+}
+
+.interval-preview-alert {
+  margin-bottom: 12px;
+}
+
+.interval-preview-summary {
+  margin-top: 12px;
+}
+
+.interval-preview-note {
+  display: block;
+  font-size: 12px;
+}
+
+.interval-preview-list {
+  max-height: 380px;
+  overflow-y: auto;
+  padding-inline-end: 4px;
+}
+
+.interval-preview-item {
+  padding-block: 6px !important;
+}
+
+.interval-time-tag {
+  font-variant-numeric: tabular-nums;
+  margin-inline-end: 0;
+}
+
+@media (max-width: 991px) {
+  .interval-preview-card {
+    position: static;
+  }
+}
